@@ -3,7 +3,7 @@
 Jogo de plataforma 2D feito na Unity (6.3 LTS) com C#, para a disciplina [nome da disciplina].
 O coelho Pipo precisa fugir de uma raposa gigante pela floresta.
 
-**Autora:** [Julia Silveira]
+**Autora:** [Julia Silveiraa]
 
 ## Estado atual
 
