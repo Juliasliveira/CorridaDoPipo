@@ -3,7 +3,7 @@
 Jogo de plataforma 2D feito na Unity (6.3 LTS) com C#, para a disciplina [nome da disciplina].
 O coelho Pipo precisa fugir de uma raposa gigante pela floresta.
 
-**Autora:** [seu nome]
+**Autora:** [Julia Silveira]
 
 ## Estado atual
 
@@ -33,7 +33,7 @@ O coelho Pipo precisa fugir de uma raposa gigante pela floresta.
 
 ## Créditos
 
-Arte Pixelada
+Arte Pixeladax
 
 Coelho: Kanmandev
 
